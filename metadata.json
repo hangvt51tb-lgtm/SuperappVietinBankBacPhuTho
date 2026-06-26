@@ -1,0 +1,6 @@
+{
+  "name": "VietinBank - Trợ lý Giao dịch",
+  "description": "Ứng dụng hỗ trợ khách hàng tại quầy giao dịch VietinBank: Giải đáp câu hỏi, Tính lãi tiết kiệm, Lịch trả nợ và Bản đồ chi nhánh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
